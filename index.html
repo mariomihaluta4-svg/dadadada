@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>DumDum Kebap</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fff7f0;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #c62828, #ff7043);
+            color: white;
+            padding: 30px 15px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #8e0000;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 12px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            padding: 30px 15px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #c62828;
+        }
+
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: #ff5722;
+        }
+
+        button {
+            background-color: #c62828;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        button:hover {
+            background-color: #ff7043;
+        }
+
+        footer {
+            background-color: #8e0000;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>DumDum Kebap</h1>
+    <p>Cel mai gustos kebap din oraș</p>
+</header>
+
+<nav>
+    <a href="#despre">Despre</a>
+    <a href="#meniu">Meniu</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="despre">
+    <h2>Despre DumDum Kebap</h2>
+    <p>
+        DumDum Kebap este locul unde foamea dispare instant.
+        Folosim ingrediente proaspete, carne suculentă și sosuri
+        speciale pentru un gust de neuitat.
+    </p>
+</section>
+
+<section id="meniu">
+    <h2>Meniul nostru</h2>
+    <div class="menu">
+        <div class="card">
+            <h3>Kebap Clasic</h3>
+            <p>Carne, salată, sos special</p>
+            <p><strong>25 lei</strong></p>
+            <button onclick="comanda('Kebap Clasic')">Comandă</button>
+        </div>
+
+        <div class="card">
+            <h3>Kebap Picant</h3>
+            <p>Carne, sos picant, legume</p>
+            <p><strong>27 lei</strong></p>
+            <button onclick="comanda('Kebap Picant')">Comandă</button>
+        </div>
+
+        <div class="card">
+            <h3>Kebap XXL</h3>
+            <p>Extra carne, extra sos</p>
+            <p><strong>32 lei</strong></p>
+            <button onclick="comanda('Kebap XXL')">Comandă</button>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>📍 Locație: Strada Gustului nr. 10</p>
+    <p>📞 Telefon: 07xx xxx xxx</p>
+    <p>⏰ Program: Luni – Duminică: 10:00 – 23:00</p>
+</section>
+
+<footer>
+    <p>© 2026 DumDum Kebap. Toate drepturile rezervate.</p>
+</footer>
+
+<script>
+    function comanda(produs) {
+        alert("Ai comandat: " + produs + " 🔥\nDumDum Kebap vine!");
+    }
+</script>
+
+</body>
+</html>
